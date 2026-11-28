@@ -1,6 +1,6 @@
 # Project Brief: Online Boutique, migrated from Google Cloud to Azure, demonstrating a micro-services application with cloud proper cloud migration
 
-**Author:** Pavan Reddy | **Date:** 2025-08-27 | **Status:** Draft v1
+**Author:** Pavan Reddy | **Date:** 2026-11-27 | **Status:** Draft v1
 
 ## 1. Why this project exists
 A small online retailer runs an 11-service shop ("Online Boutique") on Google
