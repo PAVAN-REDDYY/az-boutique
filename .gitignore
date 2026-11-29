@@ -1,0 +1,16 @@
+#terraform files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+
+# Secrets and credentials
+.env
+*.pem
+*.key
+kubeconfig*
+
+# OS and editor leftovers
+.DS_Store
+*.swp
